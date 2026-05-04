@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Clipboard Manager
+Comment=Clipboard history manager for Pop!_OS
+Exec=python3 /home/walterblack/Documents/Github/clip-board/main.py
+Icon=edit-paste
+Terminal=false
+Hidden=false
+X-GNOME-Autostart-enabled=true
